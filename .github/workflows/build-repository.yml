@@ -58,7 +58,7 @@ jobs:
 
           versions = set()
           for package in package_files:
-              match = re.fullmatch(r"plugin\.video\.hlemistcinema-(\d+(?:\.\d+)+)\.zip", package.name)
+              match = re.fullmatch(r"plugin\.video\.hlemistcinema-(\d+(?:\.\d+)+)(?:-clean)?\.zip", package.name)
               if not match:
                   raise SystemExit(f"Unexpected package filename: {package.name}")
               filename_version = match.group(1)
