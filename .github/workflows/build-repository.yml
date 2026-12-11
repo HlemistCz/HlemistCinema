@@ -76,7 +76,7 @@ jobs:
                   raise SystemExit(f"Duplicate package version: {actual_version}")
               versions.add(actual_version)
               addons.append(addon)
-              shutil.copy2(package, site / package.name)
+              shutil.copy2(package, site / f"plugin.video.hlemistcinema-{actual_version}.zip")
 
           # Repository add-on installation ZIP.
           repo_version = repo_xml.attrib["version"]
